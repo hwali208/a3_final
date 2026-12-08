@@ -27,6 +27,9 @@ where GA only runs fluctuated a lot (Figure 2). Learning clearly helped
 the GA find the better agents. Overall, these things are consistent with a Baldwin
 effect but the evidence is still limited. There could be even more runs
 with even more hyperparameter combinations for a clearer result.
+I did a small test for the inheritance with learning disabled which
+showed that the final gen's starting weights evolved
+with learning (approx -4) were better than without learning (about -18).
 
 Figure 1: Average fitness per generation, averaged over 5 runs, for GA with learning and GA alone.
 
